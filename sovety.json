@@ -1,0 +1,19 @@
+{
+  "versiya": 1,
+  "sovety": [
+    {
+      "id": "2026-12-11-perevod-terra",
+      "vid": "perevod",
+      "rod": "novaya",
+      "bylo": ["openrouter:openai/gpt-6-luna"],
+      "stalo": "openrouter:openai/gpt-6.1-terra",
+      "razdumya": "none",
+      "nazvanie": "GPT-6.1 Terra",
+      "tekst": {
+        "ru": "GPT-6.1 Terra вместо GPT-6 Luna. На иврите ошибается втрое реже.",
+        "en": "GPT-6.1 Terra instead of GPT-6 Luna. A third as many mistakes in Hebrew.",
+        "he": "GPT-6.1 Terra במקום GPT-6 Luna. בעברית: פי שלושה פחות טעויות."
+      }
+    }
+  ]
+}
